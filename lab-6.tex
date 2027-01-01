@@ -1,0 +1,310 @@
+\documentclass[10pt]{article}
+%\usepackage[latin1]{inputenc}
+\usepackage{amsmath,amssymb}
+
+\usepackage[dvips]{graphicx}                                  % usar graficos en dvi o ps
+%\usepackage[spanish,activeacute]{babel}                    % para que salga todo en espaol en vez de ingles
+\usepackage{amsfonts,amssymb,color}                            % Para usar
+%\usepackage{pstricks,pstricks-add,pst-math,pst-xkey}
+%\usepackage{lastpage}
+\usepackage{multicol}
+\usepackage{amsfonts}
+%\usepackage{ulem}
+%\usepackage{fancybox}
+\usepackage[utf8]{inputenc} 
+\usepackage[T1]{fontenc} 
+\usepackage[spanish]{babel}
+\usepackage{float}
+%                                                        %
+%  Margenes                                              %
+%                                                        %
+\parindent=2.1pc                                         % valor de sangria al principio de pï¿œrafo
+%\setlength{\oddsidemargin}{-1cm}                         % desplaza 3cm el margen izq a la derecha
+\setlength{\oddsidemargin}{0cm}                         % desplaza 3cm el margen izq a la derecha
+\setlength{\evensidemargin}{0cm}                        % corre texto ala derecha de la sangria
+%\setlength{\rightmargin}{\leftmargin}                   % sangria simï¿œrica
+\setlength{\textwidth}{17cm}                             % ancho del rengln
+\setlength{\textheight}{23 cm}                           % altura del texto
+\setlength{\topmargin}{-2cm}                             % queda impreso 5 mas abajo de lo fijado
+
+
+
+
+
+\newtheorem{pyt}{Problema}[section]
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\K}{ }
+\usepackage{dsfont}
+\def\L{\cal L}
+%\def\R{\mathbb{R}}
+\def\R{\mathbb{R}}
+\def\B{\mathbb{B}}
+%\def\C{\mathbb{C}}
+\def\C{\mathds{C}}
+%\def\K{\mathbb{K}}
+\def\K{\mathds{K}}
+\def\N{\mathbb{N}}
+\def\N{\mathbb{N}}
+\def\Z{\mathbb{Z}}
+\def\Q{\mathbb{Q}}
+\def\M{{\mathcal M}}
+\def\P{{\mathcal P}}
+%\def\P{\mathds{P}}
+\newcommand{\sen}{\mathop{\rm sen}\nolimits}
+\newcommand{\argmin}{\mathop{\rm argmin}\nolimits}
+
+\newcommand{\NN}{\mathbb{N}}
+\def\natural{{\mathop{{\rm I}\kern-.2em{\rm N}}\nolimits}}
+\def\real{{\mathop{{\rm I}\kern-.2em{\rm R}}\nolimits}}
+\def\entero{{\mathop{{\rm I}\kern-.2em{\rm Z}}\nolimits}}
+\def\racional{{\mathop{{\rm I}\kern-.2em{\rm Q}}\nolimits}}
+\def\complejo{{\mathop{{\rm I}\kern-.2em{\rm C}}\nolimits}}
+%\boldmath
+\newcommand{\cond}{\mathop{\rm cond}\nolimits}
+%\usepackage{enumerate}   (99.1),(99.2),(99.3)
+%\linespread{1.1}
+
+\usepackage{pifont} %Listas con dedo
+\usepackage{multirow}
+% \usepackage{fancyhdr}                                    % Numeracion de paginas
+%\pagestyle{fancy}                                        %
+%\fancyhf{}                                           %   para poner los numeros arriba en vez de abajo
+% % % E pagina de la derecha
+% % % O pagina de la izquierda
+% % % L  izquierda
+% % % C centro
+% % % R derecha
+% % % H cabecera
+% % % F pie
+%\lhead[\thepage]{\thesection }                       %La seccion
+%\fancyhead[LE,RO]{ \color{blue}  \thepage }                               %Numeracion de la pag
+%\fancyhead[LO]{\sl {\rightmark}}
+%\fancyhead[RE]{\sl{\leftmark}}
+\renewcommand{\labelitemi}{\large\ding{43}}% mano
+\renewcommand{\labelitemii}{\large\ding{46}}% lapiz
+%\newcounter{cuent}
+%\newcommand{\probnumero}[1]{\addtocounter{cuent}{1}\arabic{enumi}.\arabic{cuent}) \; \ \displaystyle #1}
+%\newcommand{\cabeza}[1]{\noindent{\sc \fbox{#1}}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\prb}[2]{\stepcounter{cuent}{\rm\arabic{cuent}]}}
+%\renewcommand{\theenumi}{\Roman{enumi}}
+%\renewcommand{\theenumi}{\arabic{enumi}}
+%\renewcommand{\theenumii}{\arabic{enumi}.\arabic{enumii}}
+%\renewcommand{\theenumiii}{\arabic{enumi}.\arabic{enumii}}
+%
+% INICIO
+%
+\begin{document}
+
+%
+%
+%
+
+\def\bA{\boldsymbol{A}}
+\def\bB{\boldsymbol{B}}
+\def\bH{\boldsymbol{H}}
+\def\bT{\boldsymbol{T}}
+\def\bE{\boldsymbol{E}}
+\def\bF{\boldsymbol{F}}
+\def\bQ{\boldsymbol{Q}}
+\def\bR{\boldsymbol{R}}
+\def\bD{\boldsymbol{D}}
+\def\bM{\boldsymbol{M}}
+\def\bb{\boldsymbol{b}}
+\def\bc{\boldsymbol{c}}
+\def\bp{\boldsymbol{p}}
+\def\br{\boldsymbol{r}}
+\def\bh{\boldsymbol{h}}
+\def\bG{\boldsymbol{G}}
+\def\bJ{\boldsymbol{J}}
+\def\bx{\boldsymbol{x}}
+\def\R{\mathbb R}
+\def\RR{{\rm I\!\!\!\;R}}
+\def\bI{{\mathbf I}}
+\def\bO{{\mathbf 0}}
+
+
+
+\def\f{{\mathbf{f}}}
+\def\g{{\mathbf{g}}}
+\def\u{{\mathbf{u}}}
+\def\v{{\mathbf{v}}}
+\def\x{{\mathbf{x}}}
+\def\y{{\mathbf{y}}}
+
+%\thispagestyle{empty}
+
+%
+%
+%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\noindent {\footnotesize UNIVERSIDAD DE LOS LAGOS\\
+DEPARTAMENTO DE CIENCIAS EXACTAS}
+\vspace{0.3cm}
+\hrule
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%{\usecounter{enumi}}
+
+%\boldmath
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{0.3cm}
+\centerline{{\sc C\'alculo Num\'erico} }
+\begin{center}
+Laboratorio 5: Interpolaci\'on. El objetivo de este laboratorio es aprender t\'ecnicas de interpolaci\'on, polinomial y por splines y su utilizaci\'on para crear gr\'aficos, Además de utilizaci\'on de diferentes t\'ecnicas para integraciones num\'ericas 
+
+\end{center}
+%\centerline{100 Minutos}
+
+
+%-----------------------------------------------------------------------
+\vspace{0.5cm}
+\noindent{\bf Ejercicio 1:}  Dados dos vectores $x$ e $y$ de la misma longitud $m$, el
+comando {\sc Matlab} {\tt polyfit} determina los coeficientes $c_i$ del
+polinomio de grado $n$
+$$
+p(x)=c_1x^n+\cdots c_nx+c_{n+1}
+$$
+cuya gr\'afica ajusta por cuadrados m\'{\i}nimos los puntos
+$(x_1,y_1),\dots,(x_m,y_m)$. En particular, cuando $n=m-1$, $p(x)$ es el
+polinomio de interpolaci\'on determinado por esos puntos.
+    \begin{enumerate}
+     \item Aprenda a utilizar el comando {\tt polyfit} mediante el
+    {\tt help} de {\sc Matlab}.
+    \item
+        \begin{enumerate}
+        \item Genere los puntos $(x,\sen x)$ para $x=0,1,\dots,10$.
+        \item Dibuje en un mismo gr\'afico estos puntos y los polinomios de
+        grados 5 y 10 que los ajustan en el sentido de los cuadrados
+        m\'{\i}nimos. Utilice para ello los comandos {\tt polyfit} y
+        {\tt polyval}.\\
+        Se desarrolló en \texttt{ej1\_1\_lab6.m}:
+        \begin{center}
+        \begin{tabular}{|p{12cm}|}
+        \hline 
+        \begin{verbatim}
+x=0:10;
+y=sin(x);
+p5=polyfit(x,y,5);
+p10=polyfit(x,y,10);
+y5=polyval(p5,linspace(0,10,100));
+y10=polyval(p10,linspace(0,10,100));
+plot(x,y,"*r");
+hold on
+plot(linspace(0,10,100),y5,"g");
+plot(linspace(0,10,100),y10,"b");
+legend("Puntos dados",...
+"Pol. aprox. grado 5",... 
+"Pol. aprox grado 10");
+        \end{verbatim}
+        \\ \hline
+        \end{tabular}
+        \end{center}
+        \item Indique c\'omo se ve en el gr\'afico que el de grado 10 es el
+        polinomio de interpolaci\'on.\\
+        El polinomio de grado 10 es el polinomio de interpolación porque se utilizan 11 puntos y un polinomio de grado 10 puede pasar exactamente por todos ellos.
+        \begin{figure}[H]
+            \centering
+            \includegraphics[width=0.5\textwidth]{graf_ej1_1_lab6.eps}
+        \end{figure}
+        \end{enumerate}
+    \item Dibuje en un mismo gr\'afico:
+        \begin{enumerate}
+        \item la funci\'on $\displaystyle f(x)=\frac1{1+x^2}$ para
+        $-5\le x\le5$;
+        \item los puntos $(x,f(x))$ para $x=-5,-4,\dots,4,5$;
+        \item los polinomios de grados 6 y 10 que ajustan esos puntos en el
+        sentido de los cuadrados m\'{\i}nimos.
+        \end{enumerate}
+        Explique la raz\'on de las oscilaciones que observa.
+    \item Dibuje en un mismo gr\'afico la funci\'on y los puntos del
+    item anterior, y el spline c\'ubico natural que interpola esos
+    mismos puntos. Para hacerlo, vea como se utiliza el comando
+    {\tt spline} mediante el {\tt help} de {\sc Matlab}.
+\end{enumerate}
+\noindent{\bf Ejercicio 2:} El archivo {\tt pieza.mat}  contiene valores medidos en un sistema de coordenadas rectangulares del plano de la secci\'on de una pieza mec\'anica. El contorno de esta pieza consta de tres curvas suaves que se cortan en distintos \'angulos. Por ello, las coordenadas de estos puntos se almacenaron en tres grupos, $(x_{1}, y_{1})$, $(x_{2}, y_{2})$, $(x_{3}, y_{3})$, uno para cada una de estas curvas. 
+
+\begin{enumerate}
+\item Dibuje en un mismo gr\'afico los tres conjuntos de puntos. Verifique que las tres curvas determinan un contorno cerrado y que se cortan formando \'angulos.
+\item  Justifique por qu\'e no puede utilizarse un \'unico spline c\'ubico para dibujar la secci\'on de la pieza.
+\item  Dibuje la secci\'on de la pieza mediante tres splines c\'ubicos, uno para cada curva suave. 
+\end{enumerate}
+
+\noindent{\bf Ejercicio 3:} El archivo {\tt espiral.mat}   contiene valores medidos de las coordenadas de una espiral.
+\begin{enumerate}
+\item Grafique los puntos y la espiral correspondiente mediante el comando {\tt plot} de {\sc Matlab}.
+\item Interpole por separado los puntos $(i,x_{i})$ e $(i,y_{i})$ mediante splines c\'ubicos y grafique la curva
+parametrizada que se obtiene.
+\end{enumerate}
+
+\noindent{\bf Ejercicio 4:}  Sea $f:(a,b)\subset \R\longrightarrow \R$ una funci\'on continua. Las funciones en {\sc Matlab} que vamos a utilizar durante este laboratorio para obtener una aproximaci\'on a
+$$I(f,a,b):=\int_{a}^{b}f(x)dx$$
+reciben como par\'ametro la funci\'on $f$ a integrar. Existen diversas formas en {\sc Matlab} para que una funci\'on sea par\'ametro de entrada a otra, veremos una de ellas.
+
+    \begin{enumerate}
+   \item Revise las funciones {\tt f1\_lab7.m} y {\tt f2\_lab7.m}. Escriba la expresi\'on de la funci\'on que se evalu\'o en cada uno de estos archivos.
+   \begin{center}
+\begin{tabular}[t]{|cc| c c c c c c  c c |}
+\hline
+{\tt f1\_lab7.m} & & & & & &   & &  &  \\
+\hline
+{\tt f2\_lab7.m} & & &  & & &   & &  &\\
+\hline
+\end{tabular}
+\end{center}
+Observe que estas funciones fueron escritas de forma que, si el par\'ametro de entrada x es un vector, el valor retornado por la funci\'on tambi\'en lo es.
+    \item Revise las  funciones {\tt sumtrapecios.m} y {\tt sumsimpson.m}. Ellas contienen la implementaci\'on de las reglas compuestas del trapecio y Simpson respectivamente. \'Abralas con el editor de Matlab y observe que el primer par\'ametro de entrada de cada una de ellas es la funci\'on que se desea integrar, los valores de $a$ y $b$ indican los extremos izquierdo y derecho del intervalo de integraci\'on y $h$ es el tama\~no de los subintervalos en que se divide $(a, b)$ para calcular una aproximaci\'on a $I(f,a,b)$ con ayuda de estas reglas. Tanto en {\tt sumtrapecios} como en {\tt sumsimpson} se usa el comando {\tt feval} de {\sc Matlab} para evaluar la funci\'on especificada como primer par\'ametro de entrada en puntos pertenecientes al intervalo de integraci\'on.
+Para calcular una aproximaci\'on a la integral de la funci\'an en {\tt f2\_lab7.m} entre 0 y 1 con tama\~no de paso $h=0.01$ con la regla compuesta del trapecio, escriba en la ventana de comandos de {\sc Matlab}
+\begin{center}
+\begin{tabular}{|p{17cm}|}
+\hline 
+\begin{verbatim}
+>> valortr = sumtrapecios('f2_lab7',0,1,0.01)
+          \end{verbatim}
+\\ \hline
+\end{tabular}
+\end{center}
+
+Observe la forma en que dimos a {\tt sumtrapecios} la funci\'on cuya integral se desea aproximar.
+El valor exacto de esta integral es $\dfrac{\pi}{\pi^{2}+1}(1+e)$. Para calcular el error de la aproximaci\'on calculada antes, escribamos
+ \begin{center}
+\begin{tabular}{|p{17cm}|}
+\hline 
+\begin{verbatim}
+>> abs(valortr - pi/(1+pi^2)*(exp(1)+1))
+          \end{verbatim}
+\\ \hline
+\end{tabular}
+\end{center}
+    \item Teniendo en cuenta que, si $f_{2}$ representa a la funci\'on implementada en {\tt f2\_lab7.m},
+    $$\max_{x\in[0,1]}|f_{2}''(x)|\leq 25\qquad \max_{x\in[0,1]}|f_{2}^{(iv)}(x)|\leq 350$$
+   encuentre valores para $h$ de modo que el error de la aproximaci\'on calculada con la regla compuesta de los trapecios y Simpson sea menor o igual que $10^{-4}$. Llame a las funciones {\tt sumtrapecios} y {\tt sumsimpson} para calcular una aproximaci\'on a $I(f_{2}, 0, 1)$ con las reglas compuestas del trapecio y Simpson respectivamente. Use en cada caso un valor adecuado para $h$ si se quiere que el error en la aproximaci\'on que se obtenga con cada una de ellas sea menor o igual que  $10^{-4}$. Compruebe que los errores en las aproximaciones obtenidas son efectivamente menores o iguales que  $10^{-4}$.
+ \end{enumerate}
+\noindent{\bf Ejercicio 5:}  {\sc Matlab} tiene dos comandos, {\tt quad} y {\tt quadl}, que permiten calcular aproximaciones a integrales de funciones suaves de forma que el error en la aproximaci\'on obtenida sea menor o igual que una tolerancia dada. El primero es un m\'etodo de bajo orden basado en la regla compuesta de Simpson. El segundo es un m\'etodo de orden mayor. Recuerde que mientras mayor es el orden del m\'etodo, m\'as suave debe ser la funci\'on a integrar si se quiere
+que la  aproximaci\'on calculada sea tan exacta como se espera seg\'un el m\'etodo.
+\begin{enumerate}
+\item Utilice el {\tt help} de {\sc Matlab} para conocer la sintaxis de estos comandos. Observe que los extremos del intervalo de integraci\'on deben ser finitos, es decir, estos comandos no nos permiten aproximar integrales impropias
+\item Calcule, con ayuda de {\tt quad} y {\tt quadl}, aproximaciones a las integrales consideradas en los ejercicios anteriores. ¿Son los resultados obtenidos en cada caso tan precisos como usted esperaba?
+\item Escriba una funci\'on en {\sc Matlab}, de estructura similar a {\tt f2\_lab7.m} y que permita
+ evaluar la funci\'on $f_{3}(x) =\sqrt{1-x^{2}}$. Observe que, dado que el \'area de la circunferencia
+unitaria es $\pi$ y ella est\'a formada por los puntos $\{(x,y)\in\R^{2}: x^{2} +y^{2}=1\}$, los
+puntos $(x,y)$ que pertenecen a la circunferencia unitaria en el primer cuadrante del
+plano cartesiano satisfacen $y =\sqrt{1-x^{2}}$ y calculando aproximaciones a $\displaystyle 4\int_{0}^{1}\sqrt{1-x^{2}}dx$
+  estamos calculando aproximaciones a $\pi$.
+\item Aproximemos  $\pi$ mediante   $\displaystyle \int_{0}^{1}\sqrt{1-x^{2}}dx$. Llame a {\tt quad} o {\tt quadl} con distintos valores de
+tolerancia $(10^{-6}, 10^{-7}, 10^{-8}, 10^{-9}, 10^{-10})$. ¿Obtiene cada vez un n\'umero m\'as cercano
+al valor de $\pi$ con el que trabaja {\sc Matlab}  ¿Esperaba usted que ocurriera esto? ¿Por qu\'e?
+\end{enumerate}
+{\bf Observaci\'on:} {\sc Matlab} tambi\'en incluye funciones para el c\'alculo de integrales dobles ({\tt dblquad}) o para la aproximaci\'on de integrales usando cuadratura de Gauss ({\tt quadgk}). Esta \'ultima funci\'on permite incluso que los extremos del intervalo de integraci\'on sean iguales a $\infty$ (Inf) o $-\infty$ (-Inf).
+
+\vfill
+\hrule
+\noindent
+GRA/gra \hfill   noviembre de 2026.
+\end{document}
